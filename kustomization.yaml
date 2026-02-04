@@ -1,0 +1,12 @@
+#resources
+# - mysql-deployment.yaml
+# - wordpress-deployment.yaml
+
+secretGenerator:
+  - name: mysql-pass
+    literals:
+      - password=computadorQuebrado0598
+
+resources:
+  - mysql-deployment.yaml
+  - wordpress-deployment.yaml
